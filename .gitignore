@@ -8,9 +8,17 @@
 # folders
 build/
 vs*/
+backups/
+__pycache__/
 
 # files
 *.zip
 compile_commands.json
--vs*/
-+vsxmake*/
+
+# built plugins (made by tools/build_esp.py from the user's own BladeAndBlunt.esp)
+*.esp
+*.esm
+*.esl
+
+# machine-specific tool paths (copy tools/local_paths.example.json)
+tools/local_paths.json
